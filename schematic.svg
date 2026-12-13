@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 690" width="1100" height="690">
+<title>2N3904 Colpitts oscillator with grounded capacitive divider</title>
+<rect width="1100" height="690" fill="#f8fbfc"/>
+<g stroke="#183449" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M220 60H450V92 M450 172V234 L405 265 M405 246V314 M405 295L450 326V342 M450 412V455 H545V508 M450 455V485 M450 555V590 M545 520V590 M220 280V402 M220 472V590 M220 280H405" stroke="#183449"/>
+<path d="M220 60V128 M220 198V280" stroke="#183449"/>
+<path d="M433 307L450 326L426 320Z" stroke="#183449"/>
+<path d="M433 307L450 326L426 320Z" fill="#183449"/>
+<path d="M220 128 v5 l-9 5 18 10 -18 10 18 10 -18 10 18 10 -9 5 v5" stroke="#183449"/>
+<text x="197" y="159" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">R1</text>
+<text x="197" y="182" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">8.2 kΩ</text>
+<path d="M220 402 v5 l-9 5 18 10 -18 10 18 10 -18 10 18 10 -9 5 v5" stroke="#183449"/>
+<text x="197" y="433" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">R2</text>
+<text x="197" y="456" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">2.7 kΩ</text>
+<path d="M450 342 v5 l-9 5 18 10 -18 10 18 10 -18 10 18 10 -9 5 v5" stroke="#183449"/>
+<text x="427" y="373" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">R3</text>
+<text x="427" y="396" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">22 Ω</text>
+<path d="M450 485 v5 l-9 5 18 10 -18 10 18 10 -18 10 18 10 -9 5 v5" stroke="#183449"/>
+<text x="427" y="516" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">R4</text>
+<text x="427" y="539" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">470 Ω</text>
+<path d="M966 285 v5 l-9 5 18 10 -18 10 18 10 -18 10 18 10 -9 5 v5" stroke="#183449"/>
+<text x="943" y="316" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">R5</text>
+<text x="943" y="339" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">1 kΩ</text>
+<path d="M450 92 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20" stroke="#183449"/>
+<text x="478" y="127" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">L2</text>
+<text x="478" y="150" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">1–3 mH</text>
+<text x="365" y="339" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">Q1</text>
+<text x="365" y="362" text-anchor="end" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">2N3904</text>
+<text x="335" y="44" text-anchor="middle" stroke="none" fill="#ad432b" font-family="DejaVu Sans, sans-serif" font-size="20">B01  +12 V</text>
+<path d="M450 200H874 M886 200H1035 M966 200V285 M966 355V435" stroke="#183449"/>
+<path d="M874 184v32 m12 -32v32" stroke="#183449"/>
+<text x="880" y="150" text-anchor="middle" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">C5</text>
+<text x="880" y="174" text-anchor="middle" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">47 nF</text>
+<text x="1035" y="174" text-anchor="end" stroke="none" fill="#126483" font-family="DejaVu Sans, sans-serif" font-size="19">B22  OUT</text>
+<path d="M640 200V249 M640 261V344 M640 356V410 H790V345 M790 265V200 M640 302H583V323" stroke="#183449"/>
+<path d="M790 265 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20 a10 10 0 0 1 0 20" stroke="#183449"/>
+<text x="817" y="299" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">L1</text>
+<text x="817" y="322" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">10 µH*</text>
+<path d="M624 249h32 m-32 12h32" stroke="#183449"/>
+<path d="M624 344h32 m-32 12h32" stroke="#183449"/>
+<path d="M529 508h32 m-32 12h32" stroke="#183449"/>
+<text x="667" y="252" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">C1</text>
+<text x="667" y="274" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">2.2 nF</text>
+<text x="667" y="347" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">C2</text>
+<text x="667" y="369" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">22 nF</text>
+<text x="571" y="510" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">C4</text>
+<text x="571" y="533" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">100 nF</text>
+<path d="M220 280H141 M129 280H60V644H715V410" stroke="#00776c"/>
+<path d="M129 264v32 m12 -32v32" stroke="#183449"/>
+<text x="135" y="232" text-anchor="middle" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">C3</text>
+<text x="135" y="255" text-anchor="middle" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="19">47 nF</text>
+<text x="697" y="623" text-anchor="end" stroke="none" fill="#00776c" font-family="DejaVu Sans, sans-serif" font-size="19">J1   Feedback</text>
+<path d="M204 590h32 m-26 7h20 m-14 7h8" stroke="#183449"/>
+<path d="M434 590h32 m-26 7h20 m-14 7h8" stroke="#183449"/>
+<path d="M529 590h32 m-26 7h20 m-14 7h8" stroke="#183449"/>
+<path d="M567 323h32 m-26 7h20 m-14 7h8" stroke="#183449"/>
+<path d="M950 435h32 m-26 7h20 m-14 7h8" stroke="#183449"/>
+<circle cx="220" cy="280" r="5" fill="#183449" stroke="none"/>
+<circle cx="450" cy="200" r="5" fill="#183449" stroke="none"/>
+<circle cx="450" cy="455" r="5" fill="#183449" stroke="none"/>
+<circle cx="640" cy="200" r="5" fill="#183449" stroke="none"/>
+<circle cx="640" cy="302" r="5" fill="#183449" stroke="none"/>
+<circle cx="715" cy="410" r="5" fill="#183449" stroke="none"/>
+<circle cx="790" cy="200" r="5" fill="#183449" stroke="none"/>
+<circle cx="966" cy="200" r="5" fill="#183449" stroke="none"/>
+<circle cx="1035" cy="200" r="5" fill="#183449" stroke="none"/>
+<circle cx="335" cy="60" r="5" fill="#183449" stroke="none"/>
+<text x="796" y="573" text-anchor="start" stroke="none" fill="#126483" font-family="DejaVu Sans, sans-serif" font-size="17">A01, A22   Common ground</text>
+<text x="796" y="603" text-anchor="start" stroke="none" fill="#183449" font-family="DejaVu Sans, sans-serif" font-size="16">* Nominal design value</text>
+</g></svg>
